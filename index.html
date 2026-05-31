@@ -417,11 +417,11 @@ html, body {
 const $ = id => document.getElementById(id);
 
 const GAME_DURATION = 60;
-const BOOST = 1.5;
+const BOOST = 0.5;
 // gravity: velocity increases over time (quadratic fall)
 // v0 = 0 when needle is stationary or after tap boost
 // acceleration in %/s^2
-const GRAVITY = 28;
+const GRAVITY = 90;
 
 let level = 0;
 let velocity = 0; // downward velocity in %/s (positive = falling)
